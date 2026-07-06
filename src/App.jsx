@@ -80,7 +80,7 @@ function HomePage() {
 function OrdersPage() {
   return (
     <div className="orders-page">
-      <div className="page-title">Your Orders</div>
+      <div className="page-title"><title>Ecommerce Project</title></div>
 
       <div className="orders-grid">
         <div className="order-container">
@@ -133,8 +133,9 @@ function OrdersPage() {
 
 function CheckoutPage() {
   return (
+    
     <div className="checkout-page">
-      <div className="page-title">Review your order</div>
+      <div className="page-title"><title>Ecommerce Project</title></div>
 
       <div className="checkout-grid">
         <div className="order-summary">
